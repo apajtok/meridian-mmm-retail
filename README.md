@@ -86,6 +86,27 @@ The notebook creates the assumed spend columns. Total spend is set at 10% of sal
 impressions: TV 90, YouTube 120, Meta 120, Print 250, Radio 50. Typical market rates
 could not be used directly, because they would put media spend at about 8 times sales.
 
+## Recommendations for marketers
+
+The data is synthetic and the spend is assumed, so these are lessons about using a
+marketing mix model, not advice on real budgets.
+
+1. **Do not move budget on this model alone.** TV leads in every run, but its
+   illustrative ROI ranges from 0.74 to 6.74, which includes losing money.
+2. **Test TV outside the festival weeks.** Run it in some regions, hold it back in
+   others and compare sales. TV is heaviest when festivals lift demand anyway, so a geo
+   test is the clearest way to separate the two.
+3. **Do not treat the other channels as failures.** YouTube, Meta, Print and Radio
+   cannot be ranked here because the data says too little about them. That is different
+   from showing they do not work.
+4. **Vary channels independently.** YouTube and Instagram rise and fall almost in step,
+   so their effects cannot be separated. Stagger their timing or vary them by region.
+5. **Record actual spend by channel, week and region.** Without it, ROI depends on
+   assumptions.
+6. **Ask how much a result changes when the settings change.** TV's contribution ranged
+   from 6.6% to 17.5% of sales while model fit barely moved. A good fit does not prove
+   that the channel split is right.
+
 ## Limitations
 
 - **Spend is assumed.** A different budget would give different ROI figures. These
